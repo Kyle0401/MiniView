@@ -1,0 +1,27 @@
+# Local Windows builds and IDE files
+*.exe
+*.pdb
+*.obj
+*.user
+*.suo
+.vs/
+bin/
+obj/
+
+# Never commit temporary links from --session
+*.url
+*.url.txt
+session*.txt
+projected-*.txt
+*.session
+.env
+.env.*
+*.log
+
+# Local test helpers, archives and OS files
+work/
+node_modules/
+*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store
