@@ -85,3 +85,8 @@
 | [Relay.cs](Relay.cs) | 提供本机服务、会话验证和 Windows 启动器 |
 | [index.html](index.html) · [viewer.js](viewer.js) · [style.css](style.css) | 显示小程序列表和多窗口投屏界面 |
 | [IsolationTests.cs](IsolationTests.cs) | 验证窗口隔离和失效处理 |
+
+## 贡献者
+
+- [Kyle0401](https://github.com/Kyle0401) · 项目开发与维护。
+- [Codex](https://github.com/codex) · OpenAI 编程助手，协助编写 MiniView 代码。
